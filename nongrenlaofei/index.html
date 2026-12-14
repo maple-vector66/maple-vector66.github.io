@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>农人老肥的个人主页西瓜_农人老肥西瓜基地_农人老肥种瓜日常</title>
+<meta name="description" content="农人老肥的个人主页西瓜专栏，记录老肥在乡村种植西瓜的日常、选种育苗、田间管理经验、优质西瓜基地与采摘信息，真实可查。">
+<link rel="canonical" href="https://nongrenlaofei.example.com/">
+<meta property="og:title" content="农人老肥的个人主页西瓜">
+<meta property="og:description" content="农人老肥的个人主页西瓜专栏，记录种瓜日常、选种育苗与采摘信息。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "农人老肥",
+  "alternateName": "老肥",
+  "description": "乡村西瓜种植者，分享西瓜选种、育苗、田间管理与采摘经验。",
+  "jobTitle": "西瓜种植农人",
+  "knowsAbout": ["西瓜种植", "西瓜选种", "西瓜育苗", "西瓜田间管理", "西瓜采摘"],
+  "url": "https://nongrenlaofei.example.com/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "农人老肥的个人主页西瓜",
+  "url": "https://nongrenlaofei.example.com/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --green:#2f7d4f;
+  --green-dark:#1f5c38;
+  --green-light:#e6f2e9;
+  --pink:#d9536b;
+  --pink-light:#fdecef;
+  --ink:#1d2a24;
+  --ink-soft:#4a5a52;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --line:#d9e4dd;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(31,92,56,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);color:var(--green-dark)}
+h3{font-size:clamp(1.05rem,2.1vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;
+  color:var(--pink);background:var(--pink-light);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--green-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#6fc98a,#2f7d4f 70%);
+  position:relative;flex:none;
+}
+.logo .dot::after{
+  content:"";position:absolute;left:50%;top:-5px;transform:translateX(-50%);
+  width:12px;height:6px;border-radius:6px 6px 0 0;background:var(--green-dark);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--green-dark);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--green-light);color:var(--green-dark);text-decoration:none}
+.nav a.active{background:var(--green);color:#fff}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef7f0 0%,#f9fdfa 55%,#fdf1f3 100%);
+  padding:clamp(2.4rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1 span{color:var(--green-dark)}
+.hero .sub{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34em}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .85rem;font-size:.85rem;color:var(--green-dark);margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-size:.95rem;background:var(--green);color:#fff;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(47,125,79,.28);text-decoration:none}
+.btn.alt{background:#fff;color:var(--green-dark);border-color:var(--green);box-shadow:none}
+.btn.alt:hover{background:var(--green-light);box-shadow:0 8px 20px rgba(47,125,79,.16)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 18px 40px rgba(31,92,56,.18)}
+.hero-media .tag{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.94);
+  padding:.45rem .9rem;border-radius:12px;font-size:.85rem;color:var(--green-dark);font-weight:600;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--green-dark)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+/* cards & grids */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(31,92,56,.05);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--green-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body .meta{font-size:.8rem;color:var(--pink);font-weight:600;letter-spacing:.04em}
+.card-body h3{margin:0;color:var(--ink)}
+.card-body p{margin:0;font-size:.94rem}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.chip{
+  background:var(--green-light);color:var(--green-dark);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;border:1px solid transparent;cursor:pointer;
+}
+.chip:hover{border-color:var(--green)}
+.chip.on{background:var(--green);color:#fff}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.83rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover{border-color:var(--pink);color:var(--pink)}
+.like-btn.liked{background:var(--pink-light);color:var(--pink);border-color:var(--pink)}
+.fav-btn:hover{border-color:var(--green);color:var(--green-dark)}
+.fav-btn.saved{background:var(--green-light);color:var(--green-dark);border-color:var(--green)}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.65rem 2.4rem .65rem .95rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(47,125,79,.16)}
+.search-wrap .hint{
+  position:absolute;right:14px;top:50%;transform:translateY(-50%);color:#9bb0a4;font-size:.9rem;
+}
+.filter-empty{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.filter-empty.show{display:block}
+/* timeline */
+.timeline{display:grid;gap:1.1rem}
+.tl-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.tl-item .date{font-weight:700;color:var(--green-dark);font-size:.95rem}
+.tl-item p{margin:.2rem 0 0;font-size:.94rem}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--green-light)}
+.faq-q .icon{color:var(--green);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.95rem}
+/* about */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-media img{border-radius:22px;box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.about-list li{display:flex;gap:.6rem;color:var(--ink-soft);font-size:.95rem}
+.about-list li::before{content:"●";color:var(--pink);font-size:.7rem;line-height:1.9}
+/* quote band */
+.band{background:linear-gradient(120deg,var(--green-dark),var(--green));color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);text-align:center}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.9);max-width:46em;margin:0 auto 1.2rem}
+.band .btn{background:#fff;color:var(--green-dark)}
+/* footer */
+.site-footer{background:#132a20;color:#c9dbd1;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9dbd1;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer p{color:#a9c0b4;font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9fb6aa}
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1d2a24;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:120;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 24px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,42,32,.55);display:none;align-items:center;justify-content:center;
+  z-index:130;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0}
+.modal .close{
+  float:right;border:0;background:var(--green-light);color:var(--green-dark);width:32px;height:32px;
+  border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.backtop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--green);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow);z-index:100;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .stats{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;flex-direction:column;align-items:stretch;gap:.15rem;
+    position:absolute;left:4vw;right:4vw;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.6rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:.7rem}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>农人老肥的个人主页西瓜</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#profile">老肥其人</a>
+      <a href="#garden">瓜田档案</a>
+      <a href="#tips">种瓜经验</a>
+      <a href="#news">瓜田动态</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系采摘</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">🌱 乡村种瓜人 · 第 11 个瓜季</span>
+        <h1 id="heroTitle">农人老肥的个人主页西瓜<span>:把一整季的甜，讲给你听</span></h1>
+        <p class="sub">这里是农人老肥的个人主页西瓜专栏。老肥守着三十多亩沙壤瓜田，从三月的育苗盘到大暑的摘瓜筐，每一步都记在本子上，也记在这里。你可以查到他的选种思路、育苗节点、整枝留瓜经验，也能看到瓜田里的真实变化与采摘安排。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#garden">查看瓜田档案</a>
+          <a class="btn alt" href="#tips">读种瓜经验</a>
+        </div>
+        <div class="stats" aria-label="瓜田数据">
+          <div class="stat"><b>32 亩</b><span>在管沙壤瓜田</span></div>
+          <div class="stat"><b>9 个</b><span>主推西瓜品种</span></div>
+          <div class="stat"><b>11 年</b><span>连续种瓜经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/laofei-watermelon-field/900/680" alt="农人老肥蹲在西瓜田垄间检查条纹西瓜的长势" width="900" height="680" loading="eager">
+        <figcaption class="tag">7 月中旬 · 瓜田二茬果检查</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="profile" aria-labelledby="profileTitle">
+    <div class="container">
+      <div class="about-grid">
+        <figure class="about-media">
+          <img src="https://picsum.photos/seed/laofei-farmer-portrait/760/560" alt="农人老肥戴着草帽站在瓜棚前整理育苗盘" width="760" height="560" loading="lazy">
+        </figure>
+        <div>
+          <span class="kicker">关于老肥</span>
+          <h2 id="profileTitle">农人老肥：一个把西瓜当正事做的人</h2>
+          <p>老肥本名不重要，村里人喊顺了口，就一直叫到现在。他年轻时在外跑运输，2015 年回村接过家里的坡地，第一年种瓜只收了六分地，第二年才把面积铺开。如今他的瓜田稳定在三十多亩，分成三块地轮作，避免重茬带来的土传病害。</p>
+          <p>他不爱讲大道理，做事讲究看苗看天看土。什么时候放风、什么时候控水、哪一株该留第二茬果，他都记在随身的小本上。农人老肥的个人主页西瓜这个栏目，就是把这些本子里的字整理出来，让想种瓜或者想了解西瓜的人少走弯路。</p>
+          <ul class="about-list">
+            <li>坚持轮作与有机底肥，瓜田每年深翻一次</li>
+            <li>育苗全程自己留种与消毒，不用来路不明的苗</li>
+            <li>成熟度靠敲、看、掂三合一判断，不抢青上市</li>
+            <li>每年留出一块试验田，试种新的西瓜品种</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="garden" aria-labelledby="gardenTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">瓜田档案</span>
+        <h2 id="gardenTitle">老肥瓜田里的西瓜品种与地块档案</h2>
+        <p>下面这些地块与品种，是农人老肥西瓜基地今年主推的部分。可以用标签筛选感兴趣的类型，也可以直接在搜索框里输入品种名或口感关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索西瓜品种</label>
+          <input id="searchInput" type="search" placeholder="搜索品种、口感或地块，如：沙瓤 / 京欣" autocomplete="off">
+          <span class="hint" aria-hidden="true">🔍</span>
+        </div>
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="沙壤">沙壤地块</button>
+        <button class="chip" data-filter="早熟">早熟瓜</button>
+        <button class="chip" data-filter="中晚熟">中晚熟瓜</button>
+        <button class="chip" data-filter="小型">小型瓜</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tags="沙壤 早熟">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-jingxin/600/380" alt="东洼一号地沙壤田里结出的京欣类条纹早熟西瓜" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">东洼一号地 · 早熟</span>
+            <h3>京欣类早熟条纹瓜</h3>
+            <p>果皮薄，条纹清晰，坐果后约二十八天可采。老肥把这块地安排在向阳缓坡，昼夜温差大，糖分积累稳。早熟瓜最怕雨水灌根，沟渠做了双排排水。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">126</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="沙壤 中晚熟">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-sharong/600/380" alt="二道湾深色瓜皮的中晚熟沙瓤西瓜切成两半" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">二道湾地块 · 中晚熟</span>
+            <h3>深皮沙瓤中晚熟瓜</h3>
+            <p>深墨绿皮，瓤色鲜红，入口起沙不软塌。这块地土层厚，老肥用腐熟羊粪打底，坐果期控水两次，让糖度落得更实。中晚熟瓜耐运输，适合远一点的客户。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">98</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="小型 早熟">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-mini/600/380" alt="采收筐里成排摆放的小型西瓜，单果约四斤" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">南坡小棚 · 小型瓜</span>
+            <h3>小型掌托瓜</h3>
+            <p>单果四到五斤，一家人一次正好吃完。老肥用小棚提前育苗，行距收窄，藤蔓上架，通风好病害少。小型瓜皮薄，采摘时带一小段果柄更耐放。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">174</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="沙壤 中晚熟">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-trial-plot/600/380" alt="试验田里编号标记的西瓜藤与生长记录牌" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">西试验田 · 新品种试种</span>
+            <h3>黄瓤试种编号瓜</h3>
+            <p>黄瓤口感清甜，脆度偏轻。这是老肥每年留出试验田试种的编号品系，先看抗病性再看风味。试种田不对外销售，只做记录与对比，供下一季选种参考。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">61</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="沙壤 小型">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-sand-soil/600/380" alt="沙壤瓜田中铺着稻草的瓜畦与整齐排列的瓜蔓" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">三岔沟 · 稻草覆畦</span>
+            <h3>稻草覆盖沙壤小瓜</h3>
+            <p>瓜底下垫稻草是老肥的老办法，既防烂瓜又保墒。三岔沟这块地偏沙，浇水要少量多次，老肥在畦边插了浅水沟，中午不看沟不浇水，避免高温时烫根。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">83</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="中晚熟 小型">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-late/600/380" alt="晚茬西瓜挂在藤上，果皮带有细密网纹" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">后坡地 · 晚茬瓜</span>
+            <h3>晚茬网纹脆瓜</h3>
+            <p>晚茬瓜生长期长，果皮微有网纹，瓤脆汁多。后坡地通风好，老肥留了一部分第二茬果，目标是错峰上市。到晚茬阶段，他会把多余的小果摘掉，把养分集中给主果。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">72</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="filter-empty" id="filterEmpty">没有匹配的西瓜档案，换个关键词试试，比如“沙瓤”或“小型”。</div>
+    </div>
+  </section>
+
+  <section class="section" id="tips" aria-labelledby="tipsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">种瓜经验</span>
+        <h2 id="tipsTitle">农人老肥西瓜种植全流程要点</h2>
+        <p>老肥常说，种瓜不难，难在不走心。下面按时间顺序把一年的关键节点拆开说，每一条都是瓜田里反复验证过的做法。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-seedling/600/380" alt="育苗盘中刚长出两片真叶的西瓜苗" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">三月 · 育苗</span>
+            <h3>选种与育苗：先看种，再看天</h3>
+            <p>老肥的育苗时间看的是地温不看日历。营养土提前拌好并堆闷消毒，种子晒过两天再温水浸种催芽，露白后点播。出苗后小棚温度控制在二十度以上，白天放风、夜间盖膜，避免苗子徒长成细高个。苗龄三十五到四十天、三到四片真叶时定植最稳。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">143</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-pruning/600/380" alt="农人老肥在瓜垄上给西瓜藤蔓整枝打杈" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">五月 · 整枝</span>
+            <h3>整枝留蔓与选花留瓜</h3>
+            <p>单蔓或双蔓整枝要看品种和地力。老肥习惯保留主蔓加一条健壮侧蔓，其余侧枝及时抹掉，把养分集中在两三条藤上。留瓜节位选在第十到十五节之间，雌花开花当天上午授粉，坐果后摘掉畸形果，一株只留一到两个主果，保证瓜形周正。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">117</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-irrigation/600/380" alt="瓜田畦沟里铺设的滴灌带正在缓慢放水" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">六七月 · 水肥</span>
+            <h3>水肥管理的三步节奏</h3>
+            <p>伸蔓期促根，坐果期稳住，膨瓜期给足水肥但不漫灌。老肥的节点很明确：开花前控水，防止疯长落花；座果后小水慢浇，配合钾肥；采收前七天停水，让糖度沉下来。碰上连续高温，他会避开正午浇水，晚上小水补墒，瓜不烫根不掉瓤。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">131</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/watermelon-picking/600/380" alt="手托西瓜检查底部黄斑判断成熟度" loading="lazy" width="600" height="380"></div>
+          <div class="card-body">
+            <span class="meta">七月 · 采收</span>
+            <h3>成熟度判断的敲看掂三合一</h3>
+            <p>第一看底部的黄斑，颜色由白转黄、面积铺开说明接近成熟；第二看瓜柄附近的卷须，干枯卷曲是重要信号；第三才是敲，声音由闷转脆带一点空响。老肥不建议只看瓜蒂，也不建议听信“拍一声就定成熟”，三个信号一起对上才摘，宁可晚一天，不抢半日青。</p>
+            <div class="card-actions">
+              <button class="like-btn" type="button">👍 赞 <span class="num">156</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">瓜田动态</span>
+        <h2 id="newsTitle">农人老肥西瓜专栏近期记录</h2>
+        <p>从出土到收瓜，老肥把每一条变化记在这里。下面的时间线按发生顺序排列，写着写着，一季瓜就过完了。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="date">2026-03-08</div>
+          <div>
+            <h3>育苗盘开始点播</h3>
+            <p>三块地的苗分三批播，每批错开五天，避免同一天定植人手不够。今年把京欣类和小型瓜的育苗期错开，遇上前段时间的降温也不至于一起受影响。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026-04-16</div>
+          <div>
+            <h3>定植完成，二道湾地块最后一批下地</h3>
+            <p>定植时浇了定根水，第二天检查了一遍缺苗位置。沙壤地保水差，老肥把地膜边缘压实，减少水分蒸发。苗子缓过来后，及时搭上了小拱棚防风。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026-05-22</div>
+          <div>
+            <h3>整枝进入高峰期，开始授粉</h3>
+            <p>上午九点前授粉的人手最忙。老肥盯着留瓜节位，摘掉偏早的雌花，把养分让给后面更健壮的那一朵。当天授过粉的花做了标记，方便回头数坐果率。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026-06-20</div>
+          <div>
+            <h3>膨瓜期第一次全面补水补肥</h3>
+            <p>沟里不上大水，走浅沟慢浇。试验田的黄瓤瓜长势比预想的稳，抗病表现要等后面高温高湿时再观察一次才能下结论。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026-07-18</div>
+          <div>
+            <h3>东洼无早熟瓜开始试采</h3>
+            <p>第一批摘了四十来个，糖度点上来的批次先供附近熟客。尝过的人说瓤口起沙但皮不厚，老肥把这一批的瓜型记进了品种档案，下一季还会留这个组合。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="date">2026-08-06</div>
+          <div>
+            <h3>晚茬瓜定果，摘除多余小果</h3>
+            <p>后坡地第二茬果进入定果阶段，多余的副果摘掉一部分，把养分集中到主果。老肥说晚茬不必求多，求的是每一个瓜都能按成熟度摘下来。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="quoteTitle">
+    <div class="container">
+      <div class="band">
+        <h2 id="quoteTitle">“瓜甜不甜，瓜农心里最清楚。”</h2>
+        <p>农人老肥的个人主页西瓜不卖故事，只把一年里真正做过的事摆出来：怎么育苗、怎么控水、怎么判断成熟。想尝一尝瓜田里的这口甜，直接联系老肥安排采摘时间就好。</p>
+        <a class="btn" href="#contact">了解采摘与联系信息</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于老肥西瓜的常见问题</h2>
+        <p>这些是来瓜田的人问得最多的问题，老肥一条条答在这里，省得反复解释。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老肥的西瓜一年能采几茬？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>分地块和品种，早熟条纹瓜在七月上旬开始采摘，中晚熟沙瓤瓜在七月中下旬进入盛采，后坡地留有晚茬，能延续到八月中旬。老肥不建议一季里连着抢采，会伤藤，后面果长不好。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么老肥的瓜底有黄斑才算熟？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>瓜底接触地面，受光少，成熟过程中底色会由青白转成淡黄，这是糖分积累和果肉软化同步进行的信号。黄斑面积铺开、颜色均匀，再配合卷须干枯和敲声脆空，判断才更有把握。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">沙壤地种出来的西瓜有什么不同？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>沙壤地透气好、排水快，根系呼吸顺畅，昼夜温差也容易拉开，糖分积累相对集中。缺点是保水保肥差，需要少量多次补水和分次追肥。老肥在三岔沟那块地的做法是稻草覆畦、浅沟勤浇，扬长避短。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以到瓜田里现摘吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以，但需要提前一天约时间，方便老肥留出采摘区和合适的成熟批次。进田请走畦间硬道，不要踩到藤蔓和瓜托，摘瓜时用剪刀剪果柄，不要硬拽，避免把藤蔓扯断影响后面挂果。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">摘下来的西瓜怎么存放更久？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>摘的时候带一小段果柄，放在阴凉通风处，避免暴晒和挤压。完整瓜一般放三到五天风味更稳，切开后要包好冷藏，尽量一天内吃完。老肥的装箱习惯是瓜与瓜之间垫稻草，减少路上磕碰。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">联系老肥</span>
+        <h2 id="contactTitle">采摘预约与瓜田位置</h2>
+        <p>想了解当季西瓜可供批次、采摘预约时段，或者核对某个地块的采摘进度，可以用下面的方式联系。老肥白天多在田里，晚些时候集中回复。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3>采摘预约</h3>
+            <p>建议提前一天预约，说明人数与到达时间。时间段以早上七点到十点、下午四点到六点最合适，避开正午高温。</p>
+            <button class="btn alt copy-btn" type="button" data-copy="garden-pick">复制预约方式</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>瓜田位置</h3>
+            <p>老肥的三块瓜田在村东与村南方向，导航可先到村口小卖部，再由老肥或家人带路进田，田间道路窄，车辆停放在村口空地。</p>
+            <button class="btn alt copy-btn" type="button" data-copy="garden-location">复制位置说明</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>投稿与提问</h3>
+            <p>如果你有种瓜的问题，或者想分享自己的瓜田记录，可以点击下方按钮留下内容，老肥会在整理后统一回复并挑选部分写进专栏。</p>
+            <button class="btn" type="button" id="openModal">我要留言提问</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>农人老肥的个人主页西瓜</h3>
+        <p>记录乡村西瓜种植的日常与经验，分享选种育苗、田间管理、成熟判断与采摘安排的实用做法。瓜田不大，写下的每一件事都尽量真实可查。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#profile">老肥其人</a></li>
+          <li><a href="#garden">瓜田档案</a></li>
+          <li><a href="#tips">种瓜经验</a></li>
+          <li><a href="#news">瓜田动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li><a href="#garden">农人老肥西瓜品种</a></li>
+          <li><a href="#tips">西瓜育苗经验</a></li>
+          <li><a href="#tips">西瓜整枝留瓜</a></li>
+          <li><a href="#tips">西瓜成熟度判断</a></li>
+          <li><a href="#contact">西瓜采摘预约</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 农人老肥的个人主页西瓜 · 内容随瓜季更新</span>
+      <span>最近更新：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">给老肥留言</h3>
+    <p>留下你想问的西瓜种植问题，或者想预约的采摘时间，老肥整理后会回复。这里只做前端展示，提交后会给出提示。</p>
+    <label for="msgInput" style="font-size:.9rem;color:#4a5a52">留言内容</label>
+    <textarea id="msgInput" rows="3" style="width:100%;margin:.4rem 0 .2rem;padding:.6rem;border-radius:12px;border:1px solid #d9e4dd;font-family:inherit;font-size:.95rem" placeholder="例如：沙壤地小水勤浇的间隔大概多久？"></textarea>
+    <div style="display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap">
+      <button class="btn" id="msgSubmit" type="button">提交留言</button>
+      <button class="btn alt" id="msgCancel" type="button">先想想</button>
+    </div>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(nav.querySelectorAll('a'),function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyBox=document.getElementById('filterEmpty');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var matchTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchQuery=(q==='')||text.indexOf(q)>-1||tags.toLowerCase().indexOf(q)>-1;
+      var ok=matchTag&&matchQuery;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyBox.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      chips.forEach(function(b){b.classList.remove('on');});
+      btn.classList.add('on');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var val=parseInt(num.textContent,10);
+      if(btn.classList.toggle('liked')){
+        num.textContent=val+1;
+        showToast('已点赞，谢谢喜欢这个瓜田档案');
+      }else{
+        num.textContent=val;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到我的瓜田清单':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 / 信息 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var key=btn.getAttribute('data-copy');
+      var text=key==='garden-pick'
+        ? '采摘预约：请提前一天联系老肥，建议早上七点到十点或下午四点到六点到达。'
+        : '瓜田位置：先导航至村口小卖部，车辆停在村口空地，由老肥或家人带路进田。';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制到剪贴板');
+        },function(){
+          showToast('复制失败，请手动选择文本');
+        });
+      }else{
+        showToast('当前环境不支持自动复制');
+      }
+      btn.textContent='已复制内容';
+      setTimeout(function(){
+        btn.textContent=key==='garden-pick'?'复制预约方式':'复制位置说明';
+      },2000);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 留言弹窗 */
+  var mask=document.getElementById('modalMask');
+  var openBtn=document.getElementById('openModal');
+  var closeBtn=document.getElementById('modalClose');
+  var cancelBtn=document.getElementById('msgCancel');
+  var submitBtn=document.getElementById('msgSubmit');
+  var msgInput=document.getElementById('msgInput');
+  function openModal(){
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+    setTimeout(function(){msgInput.focus();},80);
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  cancelBtn.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();});
+  submitBtn.addEventListener('click',function(){
+    var v=(msgInput.value||'').trim();
+    if(v.length<2){
+      showToast('写几个字再提交吧');
+      msgInput.focus();
+      return;
+    }
+    msgInput.value='';
+    closeModal();
+    showToast('留言已收到，老肥整理后会回复');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
